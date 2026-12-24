@@ -570,9 +570,9 @@ void Display_All_Vehicles()
             {
                 cars[i][j] = vehicles[i][j-1];
                 if(cars[i][j] == 1)
-                    printf("Car\t");
-                else if(cars[i][j] == 2)
                     printf("Bike\t");
+                else if(cars[i][j] == 2)
+                    printf("Car\t");
                 else if(cars[i][j] == 3)
                     printf("Truck\t");
             }
